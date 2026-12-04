@@ -1,0 +1,7 @@
+export const PROJECTS_QUERY_KEY = 'projects'
+export const PROJECT_TREE_QUERY_KEY = 'project-tree'
+export const PROJECT_MEMBERS_QUERY_KEY = 'project-members'
+export const PROJECT_DETAIL_QUERY_KEY = 'project-detail'
+export const REQUEST_QUERY_KEY = 'request'
+export const VARIABLES_QUERY_KEY = 'variables'
+export const ADMIN_USERS_QUERY_KEY = 'admin-users'
