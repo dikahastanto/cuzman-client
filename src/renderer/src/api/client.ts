@@ -3,7 +3,7 @@ import { useSessionStore } from '@/stores/session-store'
 import { endSession, SESSION_EXPIRED_NOTICE } from '@/features/auth/session'
 import type { HttpMethod } from '@shared/types'
 
-export const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:3000'
+export const API_URL = (import.meta.env.VITE_API_URL ?? 'http://localhost:3000').replace(/\/+$/, '')
 
 export class ApiError extends Error {
   status: number

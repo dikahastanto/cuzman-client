@@ -7,9 +7,19 @@ import { runPostScript } from './script-runner'
 
 const METHODS_WITHOUT_BODY = ['GET', 'HEAD']
 
+const describeError = (error: Error) => {
+  const code = (error as Error & { code?: unknown }).code
+  const detail =
+    error.message ||
+    (error instanceof AggregateError && error.errors[0] instanceof Error
+      ? describeError(error.errors[0])
+      : '')
+  return typeof code === 'string' && !detail.includes(code) ? `${detail} (${code})`.trim() : detail
+}
+
 const toErrorMessage = (error: unknown) => {
   if (!(error instanceof Error)) return String(error)
-  const cause = error.cause instanceof Error ? error.cause.message : ''
+  const cause = error.cause instanceof Error ? describeError(error.cause) : ''
   return cause || error.message
 }
 
