@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/<username>/cuzman-client/releases">Download</a> ·
-  <a href="https://github.com/<username>/cuzman-server">Server</a>
+  <a href="https://github.com/dikahastanto/cuzman-server">Server</a>
 </p>
 
 ---
